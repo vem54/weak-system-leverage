@@ -12,7 +12,7 @@ You are scaling the space of possible errors.
 
 ---
 
-## 2. A simple system creates the learning environment
+## A simple system creates the learning environment
 
 If you don’t have a robust system that is sufficiently simple, you can’t create tight feedback loops early on.
 And if you don’t have tight feedback loops, you wipe your own learning process.
@@ -27,7 +27,7 @@ But if the system is too complex too early, your brain never gets clean reps. Yo
 
 ---
 
-## 3. Blunders are symptoms of failed systems
+## Blunders are symptoms of failed systems
 
 Blunders are almost always a symptom of failed systems.
 
