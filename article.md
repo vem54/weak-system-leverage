@@ -1,4 +1,4 @@
-# Complexity on top of a weak system does not create leverage
+# Systems matter
 
 If you don’t have a robust system from the get-go, layering complexity on top of it does not get you leverage.
 It gives you fragility.
